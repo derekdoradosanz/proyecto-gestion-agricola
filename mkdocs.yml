@@ -1,0 +1,18 @@
+
+site_name: Proyecto de Gestión Agrícola
+site_description: Proyecto Intermodular de ASIR
+site_url: https://derekdoradosanz.github.io/proyecto-gestion-agricola/
+
+repo_url: https://github.com/derekdoradosanz/proyecto-gestion-agricola
+repo_name: GitHub
+
+theme:
+  name: material
+  language: es
+
+nav:
+  - Inicio: index.md
+  - Introducción: 01_introduccion.md
+  - Análisis del contexto: 02_analisis_contexto.md
+  - Alcance: 03_alcance.md
+  - Requisitos: 04_requisitos.md
